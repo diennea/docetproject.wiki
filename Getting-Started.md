@@ -164,8 +164,11 @@ Configuration is done by calling method init with an input param consisting of a
 * `elements` allows to initialize Docet with the html id of the elements previously defined with the goal of rendering the different parts of the online documentation;
 * `packages` to specify a list of documentation packages available for browsing (though static in this example, it is very likely that a real application generates this list in a dynamic way);
 * `localization` information regarding localization such as language to be used on documentation packages along with a few additional info such as pagetitle, product name, etc (below a list of values that can be customized):
-| Name | Description |
-| ---- | ----------- |
-|mainPageDescription|ciao|
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 ### On the Server Side
