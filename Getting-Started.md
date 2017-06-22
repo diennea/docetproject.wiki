@@ -184,5 +184,7 @@ Configuration is done by calling method init with an input param consisting of a
     * `packagelist_error`, an error occurs while retrieving the list of available packages (their description to be shown on the dashboad)
     * `response_error`, an error happens during retrieval of a documentation resource in general.
 
+Finally, in order to actually initialize and start (the client side of) Docet, `Docet.jumpToHomepage()` is called so as to initialize any necessary front-end component and show the main dashboard reporting the list of available packages. An example of Web page rendered after calling `jumpToHomepage` is shown below (of course for a correct rendering it is mandatory to have correctly integrated Docet on the server side as well).
+
 
 ### On the Server Side
