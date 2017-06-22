@@ -179,10 +179,10 @@ Configuration is done by calling method init with an input param consisting of a
 | `topLink` | Label to use for the "back-to-top" button |
 
 * `callbacks` that defines functions to be called by docet.js when the following circumstances occur:
-** `page_changed`, a documentation page is loaded
-** `search_error`, an error occurs during a search request
-** `packagelist_error`, an error occurs while retrieving the list of available packages (their description to be shown on the dashboad)
-** `response_error`, an error happens during retrieval of a documentation resource in general.
+    * `page_changed`, a documentation page is loaded
+    * `search_error`, an error occurs during a search request
+    * `packagelist_error`, an error occurs while retrieving the list of available packages (their description to be shown on the dashboad)
+    * `response_error`, an error happens during retrieval of a documentation resource in general.
 
 
 ### On the Server Side
