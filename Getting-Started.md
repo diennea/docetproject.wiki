@@ -169,7 +169,7 @@ Configuration is done by calling method init with an input param consisting of a
 | ------------- |:-------------:|
 | `mainPageDescription` | Message to show on the documentation dashboard (see below) | 
 | `emptyPackageList` | Message to display on the main documentation dashboard when no documentation package is available for browsing | 
-| `language`     | A two-letter code corresponding to the language of the application (this typically generated dynamically) |  
+| `language`     | A two-letter code corresponding to the language of the application (typically generated dynamically) |  
 | `searchButtonLabel` | Label to show on the search button on the search bar |
 | `searchInputPlaceholder` | A message to be shown in the search box |
 | `searchResultTitle` | title to be shown of the page showing the results of a text search |
@@ -177,5 +177,12 @@ Configuration is done by calling method init with an input param consisting of a
 | `noResultsFound` | Message to show on the search results' page when the searched word/sentence did not match any document |
 | `someResultsFound` | Message to show when the searched keyword produced actual results |
 | `topLink` | Label to use for the "back-to-top" button |
+
+* `callbacks` that defines functions to be called by docet.js when the following circumstances occur:
+** `page_changed`, a documentation page is loaded
+** `search_error`, an error occurs during a search request
+** `packagelist_error`, an error occurs while retrieving the list of available packages (their description to be shown on the dashboad)
+** `response_error`, an error happens during retrieval of a documentation resource in general.
+
 
 ### On the Server Side
