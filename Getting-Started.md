@@ -163,12 +163,19 @@ Configuration is done by calling method init with an input param consisting of a
 
 * `elements` allows to initialize Docet with the html id of the elements previously defined with the goal of rendering the different parts of the online documentation;
 * `packages` to specify a list of documentation packages available for browsing (though static in this example, it is very likely that a real application generates this list in a dynamic way);
-* `localization` information regarding localization such as language to be used on documentation packages along with a few additional info such as pagetitle, product name, etc (below a list of values that can be customized):
+* `localization` information regarding localization such as language to be used on documentation packages along with a few additional info such as pagetitle, product name, etc. Below a list of values that can be configured (if left unspecified a default value will be used):
 
 | Name          | Description   |
 | ------------- |:-------------:|
-| mainPageDescription      | a message to show on the documentation dashboard (see below) | 
-| col 2 is      | centered      |   
-| zebra stripes | are neat      |
+| `mainPageDescription` | Message to show on the documentation dashboard (see below) | 
+| `emptyPackageList` | Message to display on the main documentation dashboard when no documentation package is available for browsing | 
+| `language`     | A two-letter code corresponding to the language of the application (this typically generated dynamically) |  
+| `searchButtonLabel` | Label to show on the search button on the search bar |
+| `searchInputPlaceholder` | A message to be shown in the search box |
+| `searchResultTitle` | title to be shown of the page showing the results of a text search |
+| `showMoreResults` | label for the "show more results" button on the search results' page |
+| `noResultsFound` | Message to show on the search results' page when the searched word/sentence did not match any document |
+| `someResultsFound` | Message to show when the searched keyword produced actual results |
+| `topLink` | Label to use for the "back-to-top" button |
 
 ### On the Server Side
