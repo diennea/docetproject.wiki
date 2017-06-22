@@ -26,5 +26,19 @@ Docet has been conceived as a single-page application: the simplest way to inclu
     </body>
 </html>
 ```
+First of all, as shown above, `docet.js` javascript library and `docet.css` stylesheet are imported along with jQuery script, which is needed as docet.js relies on jQuery functions. The `docet.css` stylesheet provides the base classes that define a default look-and-feel and layout for the documentation: these classes can be overridden in order to devise a completely customized layout depending on the theme of the hosting application.
+
+Second, it necessary to define a base structure of html elements that will be adpoted by the javascript engine to render the actual documentation. More specifically, Docet needs:
+* an html element acting as a "container" for the whole Docet Web application;
+* an html element acting as the anchor for the actual page content to be shown;
+* an html element necessary to host the table of contents (TOC) of the documentation;
+* one exploited in order to render the search bar;
+* one adopted to render a navigation bar (breadcrumbs);
+* an element acting as a footer, so that the js script can hook any content meant to be shown at the bottom of the page;
+Once defined in the html page, these elements can be arranged in a way that suits your need and annotated with a set of default css classes providing a base layout definition.
+
+
+
+
 
 ### On the Server Side
