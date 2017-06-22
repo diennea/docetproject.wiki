@@ -36,7 +36,7 @@ Second, it necessary to define a base structure of html elements that will be ad
 * one adopted to render a navigation bar (breadcrumbs);
 * an element acting as a footer, so that the js script can hook any content meant to be shown at the bottom of the page;
 Once defined in the html page, these elements can be arranged in a way that suits your need and annotated with a set of default css classes providing a base layout definition.
-```
+```html
 <html xmlns="http://www.w3.org/1999/xhtml">
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
@@ -75,7 +75,7 @@ Once defined in the html page, these elements can be arranged in a way that suit
 </html>
 ```
 Then, Docet javascript needs to be instructed of the ids of the elements above and, also, properly configured with a few additional information necessary so that the library can behave correctly.
-```
+```html
 <html xmlns="http://www.w3.org/1999/xhtml">
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
