@@ -7,6 +7,24 @@ On the _server side_ is it necessary to include the actual _Docet engine_ so tha
 
 In the following sections, a step-by-step guide on how integrating Docet into your existing Java-based applications is provided: the  code snipped adopted are taken from the sample application example included in the code under the `docet-sample-app` folder.
 
+### Requirements
+In order to work Docet simply requires jQuery 1.x and Java 8. 
+
 ### On the Browser Side
+Docet has been conceived as a single-page application: the simplest way to include it in your application is to define a Web page including the necessary javascript and css files, such as in the following sample code snippet:
+```
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="js/jquery.min.js" type="text/javascript"></script>
+        <link href="docetres/docet/docet.css" type="text/css" rel="stylesheet" />
+        <script src="docetres/docet/docet.js" type="text/javascript"></script>
+    </head>
+    <body>
+        ...
+    </body>
+</html>
+```
 
 ### On the Server Side
