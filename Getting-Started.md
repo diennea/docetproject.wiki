@@ -1,2 +1,2 @@
-
-# Integrating Docet into and 
+## Integrating Docet into an Existing Application
+Integrating Docet into an existing application is a process involving two parts of your application's architecture: the _backend side_ and the _clien-side_.
