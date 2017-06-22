@@ -202,7 +202,7 @@ package docet.servlets;
 
 ...
 
-ic class DocetSimpleServlet extends HttpServlet {
+public class DocetSimpleServlet extends HttpServlet {
 
     private static final Logger LOGGER = Logger.getLogger(DocetSimpleServlet.class.getName());
 
