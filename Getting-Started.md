@@ -165,9 +165,9 @@ Configuration is done by calling method init with an input param consisting of a
 * `packages` to specify a list of documentation packages available for browsing (though static in this example, it is very likely that a real application generates this list in a dynamic way);
 * `localization` information regarding localization such as language to be used on documentation packages along with a few additional info such as pagetitle, product name, etc (below a list of values that can be customized):
 
-| Name          | Descriptionl  |
+| Name          | Description   |
 | ------------- |:-------------:|
-| col 3 is      | right-aligned | 
+| mainPageDescription      | a message to show on the documentation dashboard (see below) | 
 | col 2 is      | centered      |   
 | zebra stripes | are neat      |
 
