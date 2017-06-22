@@ -36,8 +36,45 @@ Second, it necessary to define a base structure of html elements that will be ad
 * one adopted to render a navigation bar (breadcrumbs);
 * an element acting as a footer, so that the js script can hook any content meant to be shown at the bottom of the page;
 Once defined in the html page, these elements can be arranged in a way that suits your need and annotated with a set of default css classes providing a base layout definition.
-
-
+```
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="js/jquery.min.js" type="text/javascript"></script>
+        <link href="docetres/docet/docet.css" type="text/css" rel="stylesheet" />
+        <script src="docetres/docet/docet.js" type="text/javascript"></script>
+    </head>
+    <body>
+        <div id="docet">
+            <div class="docet-titlebar-container">
+                <div class="docet-layout">
+                    <div id="docet-maintitle" class="docet-maintitle">Docet</div>
+                </div>
+            </div>
+            <div class="docet-header-container">
+                <div class="docet-layout">
+                    <div id="crumbs-anchor" class="docet-breadcrumbs-container docet-breadcrumbs"></div>
+                    <div id="docet-search" class="docet-search-container"></div>
+                </div>            
+            </div>
+            <div id="docet-main-container" class="docet-main-container">
+                <div class="docet-layout">
+                    <div id="menu-anchor" class="docet-menu-container"></div>
+                    <div id="content-anchor" class="docet-content-container docet-content"></div>
+                </div>
+            </div>
+            <div id="docet-footer-container" class="docet-footer-container">
+                <div class="docet-layout">
+                    <div id="footer-anchor" class="docet-footer"></div>
+                </div>
+            </div>            
+        </div>
+        ...
+    </body>
+</html>
+```
+Then, Docet javascript needs to be instructed of the ids of the elements above and, also, properly configured with a few additional information necessary for a correct behavior. 
 
 
 
