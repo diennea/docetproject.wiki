@@ -12,7 +12,7 @@ In order to work Docet simply requires jQuery 1.x and Java 8.
 
 ### On the Browser Side
 Docet has been conceived as a single-page application: the simplest way to include it in your application is to define a Web page including the necessary javascript and css files, such as in the following sample code snippet:
-```
+```html
 <html xmlns="http://www.w3.org/1999/xhtml">
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
