@@ -109,7 +109,7 @@ Then, Docet javascript needs to be instructed of the ids of the elements above a
                 </div>
             </div>            
         </div>
-                    Docet.init({
+            Docet.init({
                 packages: {
                     list: ['sampledoc']
                 },
