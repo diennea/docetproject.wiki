@@ -109,6 +109,7 @@ Then, Docet javascript needs to be instructed of the ids of the elements above a
                 </div>
             </div>            
         </div>
+        <script>
             Docet.init({
                 elements: {
                     main: "#docet-main-container",
@@ -156,6 +157,7 @@ Then, Docet javascript needs to be instructed of the ids of the elements above a
                 }
             });
             Docet.jumpToHomepage();
+        </script>
     </body>
 </html>
 ```
