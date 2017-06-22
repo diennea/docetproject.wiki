@@ -110,9 +110,6 @@ Then, Docet javascript needs to be instructed of the ids of the elements above a
             </div>            
         </div>
             Docet.init({
-                packages: {
-                    list: ['sampledoc']
-                },
                 elements: {
                     main: "#docet-main-container",
                     content: '#content-anchor',
@@ -130,6 +127,9 @@ Then, Docet javascript needs to be instructed of the ids of the elements above a
                         name: 'ACMe Docet\'s Sample app',
                         version: '0.0.1'
                     }
+                },
+                packages: {
+                    list: ['sampledoc']
                 },
                 callbacks: {
                     response_error: function (response) {
@@ -159,7 +159,9 @@ Then, Docet javascript needs to be instructed of the ids of the elements above a
     </body>
 </html>
 ```
+Configuration is done by calling method init with an input param consisting of a Javascript object containing the necessary configuration details:
 
-
+* `elements` allows to initialize Docet with the html id of the elements previously defined with the goal of rendering the different parts of the online documentation;
+* `packages` to specify a list of documentation packages available for browsing (though static in this example, it is very likely that a real application generates this list in a dynamic way);
 
 ### On the Server Side
