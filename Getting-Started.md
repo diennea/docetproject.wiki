@@ -299,6 +299,8 @@ docet.version=${pom.version}
 #do not need to be specified (here is done only for dev mode)
 docet.package.docs.dirpath=main/docs
 docet.package.searchindex.dirpath=../target/docet/index
+
 docet.previewmode=true
 docet.language.default=en
 ```
+
