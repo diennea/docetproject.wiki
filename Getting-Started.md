@@ -239,3 +239,66 @@ public class DocetSimpleServlet extends HttpServlet {
     }
 }
 ```
+Anyway, first of all it is necessary to initialize and create an instance of `DocetManager`: this can be achieved for instance by adopting a `ServletContextListener` in order to instantiate a `DocetManager` and add it to the `ServletContext`. As an example, take a look at `DocetConfigurator` in `docet-sample-app`:
+```java
+package docet.servlets;
+
+...
+
+public class DocetConfigurator implements ServletContextListener {
+
+    private static final Logger LOGGER = Logger.getLogger(DocetConfigurator.class.getName());
+
+    @Override
+    public void contextInitialized(ServletContextEvent ctx) {
+        LOGGER.log(Level.SEVERE, "Docet is starting");
+        ServletContext application = ctx.getServletContext();
+        Properties configuration = new Properties();
+        Properties docPackages = new Properties();
+        try {
+            configuration.load(Thread.currentThread().getContextClassLoader().getResourceAsStream("docet.conf"));
+            docPackages.load(Thread.currentThread().getContextClassLoader().getResourceAsStream("docet-packages.conf"));
+
+            final DocetConfiguration docetConf = new DocetConfiguration(configuration);
+            docPackages.entrySet().stream().forEach(docPackage -> {
+                Path packagePath = Paths.get(docPackage.getValue().toString());
+                if (!packagePath.isAbsolute()) {
+                    packagePath = Paths.get(application.getRealPath("/")).resolve(packagePath);
+                }
+                docetConf.addPackage(docPackage.getKey().toString(), packagePath.toString());
+            });
+            final DocetManager manager = new DocetManager(docetConf, new DocetSamplePackageLocator(docetConf));
+            manager.start();
+            application.setAttribute("docetEngine", manager);
+            LOGGER.log(Level.SEVERE, "Docet configured, config:" + docetConf);
+        } catch (DocetException | IOException e) {
+            LOGGER.log(Level.SEVERE, "Impossible to properly setting up Docet configuration for Manager. ", e);
+        }
+    }
+
+    @Override
+    public void contextDestroyed(ServletContextEvent sce) {
+        LOGGER.log(Level.INFO, "DOCet is shutting DOWN");
+        try {
+            ((DocetManager) sce.getServletContext().getAttribute("docetEngine")).stop();
+        } catch (InterruptedException e) {
+            LOGGER.log(Level.SEVERE, "Error on shutting down Docet. ", e);
+            Thread.currentThread().interrupt();
+        }
+    }
+
+}
+```
+Actual configuration parameters are taken from file `docet.conf` in `docet-sample-app`:
+```text
+docet.debugmode=true
+docet.version=${pom.version}
+
+#package and searchindex path are relative to package docs main folder
+#usually docet.package.docs.dirpath and docet.package.searchindex.dirpath
+#do not need to be specified (here is done only for dev mode)
+docet.package.docs.dirpath=main/docs
+docet.package.searchindex.dirpath=../target/docet/index
+docet.previewmode=true
+docet.language.default=en
+```
