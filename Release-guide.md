@@ -12,7 +12,7 @@ git checkout master
 git push --dry-run
 ```
 
-Ensure you have at least JDK10
+Ensure you have at least JDK11
 ```
 $JAVA_HOME/bin/java -version
 ```
@@ -29,7 +29,7 @@ RELEASE_DEVELOPMENT_VERSION=1.11.1-SNAPSHOT
 RELEASE_VERSION=1.11.0
 MASTER_DEVELOPMENT_VERSION=1.12.0-SNAPSHOT
 TAG=v$RELEASE_VERSION
-JAVA_HOME=/usr/java/current10
+JAVA_HOME=/usr/java/current11
 
 
 git checkout master
