@@ -43,6 +43,19 @@ From now you can expect:
 - you have a release branch named BRANCH_NAME
 - in BRANCH_NAME pom.xml version is RELEASE_DEVELOPMENT_VERSION
 
+## Prepare release branch (for minor/point releases)
+
+```
+BRANCH_NAME=release/0.7
+RELEASE_DEVELOPMENT_VERSION=0.7.2-SNAPSHOT
+RELEASE_VERSION=0.7.1
+TAG=v$RELEASE_VERSION
+
+
+git checkout $BRANCH_NAME
+git pull
+git push --dry-run
+```
 
 ## Perform release on the branch
 
